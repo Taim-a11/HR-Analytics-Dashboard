@@ -43,3 +43,32 @@ This project is an interactive HR Analytics Dashboard developed in Microsoft Pow
 - Data Visualization
 - Dashboard Design
 - HR Analytics
+---
+
+# Dashboard Preview
+
+## Executive Dashboard
+
+![Executive Dashboard](Executive%20Dashboard.png)
+
+---
+
+## Employee Insights
+
+![Employee Insights](Employee%20Insights.png)
+
+---
+
+## Salary & Experience
+
+![Salary & Experience](Salary%20%26%20Experience.png)
+
+---
+
+# Author
+
+**Muhammad Taimoor**
+
+Aspiring Data Analyst
+
+**Tools:** Power BI | Excel | Power Query | DAX
